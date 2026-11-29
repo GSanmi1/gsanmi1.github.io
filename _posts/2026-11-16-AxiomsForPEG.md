@@ -741,6 +741,8 @@ Observe immeditely that $M_{AB}$ as a set is the line orthogonal to $r_{AB}$; $M
 
 # 8. Parallel.
 
+## 8.1. Introduction: Exercise 2.2.
+
 To conclude this section we are going to present the axiom of the parallel lines. We are going to discuss why this statement is needed to be introduced as an axiom and the importance of it. Let's start with an exercise:
 
 <br>
@@ -763,8 +765,195 @@ Consider two lines $a,b \subset \textbf{P} : a \neq b \wedge a \cap b = \Set{P}$
 
     <br>
 
-- If we try to prove that $r_{AB} \perp r_{CB}$.
+- To prove that $r_{AB} \perp r_{CB}$ requires a tool we dont have.
 
     <br>
 
+## 8.2. Teorema 2.31. Existance of the parallel line to other passing through a point.
+
+We are going to see that, for any line $r \subset \textbf{P}$ and any point $P \in \textbf{P} - r$, there is other line $s \subset \textbf{P} : r \mid \mid s$.
+
+<br>
+
+In order to build, it, is enough to consider the orthogonal line $a \perp r$ passing thgourh $P$ and then, the orthogonal line $s \perp_P a$. To prove it, first observe that $s \neq r$. Now, take $M = mid[P,\sigma_r(P)] \in r$ and consider $m_{M,\sigma_s(M)}$. 
+
+
+Obviously, this line is $s$ $(\forall Q(d(Q,M) = d(Q,\sigma_s(M)) \iff \sigma_s(Q) = Q \iff Q \in s))$, since $\sigma_s$ preserve distances. Then, since $s$ is the bisector of $[M,\sigma_s(M)]$ it must be $s \cap r = \varnothing$, otherwise, we would have two distintc orthogonal lines to $a$ passing through the same point, in contradiction with the uniquity of the orthogonal line passing through a point.
+
+![Parallel](/assets/images/Maths/Geometry/Parallel.png)
+
+<br>
+
+## 8.3. Axiom P7: Uniquity of the parallel line.
+
+The uniquity of the line build above cannot be demostrated, it must be accepted in an axiomatic way:
+
+$$\boxed{ \begin{aligned}\text{ Axiom } &  P7: (Parallel \ Axiom) \\  \forall &  \text{ line } r \ \forall P \ \exists! \text{ line } s \mid \mid r : P \in s \quad \end{aligned}}$$
+
+<br>
+
+Observe that now, parallel lines is a equivalence relation:
+
+- $a \mid \mid a$. Since $a = a$.
+- $a \mid \mid b \implies b \mid \mid a$ by the conmutativity of the intersection.
+- $a \mid \mid b \wedge b \mid \mid c \implies a \mid \mid c$. 
+
+    Supose that $a \mid \mid b$ and $b \mid \mid c$ but $a \cap c = P$, then we would have two distinct parallel lines to $b$ passing through the same point, contradicting $P7$.
+
+    <br>
+
+Now, we can complete the exercise 2.2. If $m_{AB}$ and $m_{BC}$ are orthogonals, then, let's consider the unique parallel line to $m_{AB}$ passing through $mid[B,C]$ (by $P7$), $l$.
+
+Observe that since $m_{AB} \perp m_{BC}$ and $l \mid \mid m_{AB}$ then $l \perp m_{BC}$ (note that, in the demonstration of the theorem before, we already demonstrate that two paralalel lines are orthogonal to the same lines). Consider $r_{BC}$, this line is orthogonal to $m_{BC}$ and pass through the mid point of $[B,C]$, by the uniquity of the orthogonal line and the parallel line, $r_{BC} = l$.
+
+<br>
+
+# 9. Exercises.
+
+## 9.3.
+
+**Let be $A,B,C \in r, A \neq C, \gamma \in \mathbb{R}^r$ as in $P3$, then is**
+
+$$B = mid[A,C] \iff \gamma(B) = \frac{1}{2}(\gamma(A) + \gamma(C))$$
+
+<br>
+
+Let say that, by the $P3$ axiom, is:
+
+$$d(A,B) = d(B,C) \iff \delta_{\mathbb{R}}(\gamma(A),\gamma(B)) = \delta_{\mathbb{R}}(\gamma(B),\gamma(C)) \iff \| \gamma(B) - \gamma(A)\| = \| \gamma(C) - \gamma(B)\|$$
+
+Then, we use the difference square tecnique to clean $\gamma(B)$: $\| \gamma(B) - \gamma(A)\| = \| \gamma(C) - \gamma(B)\|\iff$
+
+$$(\gamma(B) - \gamma(A) + \gamma(C) - \gamma(B))(\gamma(B) - \gamma(A) - [\gamma(C) - \gamma(B)]) = 0 \iff$$
+
+$$(\gamma(C) - \gamma(A))(2 \gamma(B)- (\gamma(C) + \gamma(A)))=0$$
+
+Now, since $\gamma$ is an isometry (biyective); $A \neq C \iff \gamma(A) \neq \gamma(C)$, hence $\gamma(B)=\frac{1}{2}(\gamma(C) + \gamma(A))$, and the equivalence chain give us the exercise finished.
+
+<br>
+
+## 9.4.
+
+**Demonstrate using the $P3$ axiom that exists $C$ unique such $B = mid[A,C]$**
+
+Take $r \subset \textbf{P}$ a line and $A \neq B$ two points of the line. 
+Using the result above we do know that, let's suppose that there is some $C \in r_{AB}: B = mid[A,C]$, then the following relation get's satisfied:
+
+$$B = mid[A,C] \iff \gamma(B) = \frac{1}{2}(\gamma(A) + \gamma(C)) \iff C = \gamma^{-1}(2\gamma(B) - \gamma(A))$$
+
+Note that, since the equation has solution our $C \in r_{AB}$ exists, and since $\gamma \in \mathbb{R}^{r_{AB}}$ is a biyection, which means that stablish a correspondence 'one-to-one' between $r$ and $\mathbb{R}$, hence, the unique point of $\mathbb{R}$ satisfying the condition is uniquely asigned to $C$, so $C$ as a point in $r$ satisfying the condition is also unique.
+
+<br>
+
+## 9.5. 
+
+Let be $r \subset \textbf{P}$ and $A,B \in r : A \neq B$ then:
+
+- Exists an application $\gamma \in \mathbb{R}^r: \gamma(A) = 0 \wedge \gamma(B)>0$.
+
+  
+    Let be $\gamma \in Isom(r, \mathbb{R})$, then observe that if $\gamma' \in Isom(r,\mathbb{R}) \implies \gamma'(x) = \sigma \gamma(x) + \tau : \sigma \in \Set{-1,1} \wedge \tau \in \mathbb{R}$ we can stablish the following equations:
+
+    $$\begin{cases}  \gamma'(A) = \sigma \gamma(A) + \tau = 0 \\ \gamma'(B)  = \sigma \gamma(B) + \tau > 0\end{cases} \iff \tau = -\sigma \gamma(A)\wedge \left(\begin{cases} \sigma = 1 & \gamma(B) > \gamma(A) \\  \sigma = -1 & \gamma(B) < \gamma(A)  \end{cases}\right)$$
+
+    And we built $\gamma'$ as the statement requires.
+
+    <br>
+
+- Note that if we take $\gamma, \gamma'$ as the axiom $P3$ demands with $\gamma(A) = \gamma'(A)= 0$ and $\gamma(B),\gamma'(B) > 0$, then remember that both are as much $\gamma' = \sigma \gamma + \tau$ as before. 
+
+    Then, 
+
+    $$\begin{cases}  \gamma'(A) = \sigma \gamma(A) + \tau = 0 \\ \gamma'(B)  = \sigma \gamma(B) + \tau > 0\end{cases} \iff \tau = 0 \wedge \sigma = 1$$
+
+    Hence, $\gamma' \circ \gamma^{-1}$ fix $0$ and $\alpha = \gamma(B)$, thus $\gamma' \circ \gamma^{-1} = id_\mathbb{R} \iff \gamma' = \gamma$ by the section $C$ of the exercise $1.5$.
+
+    <br>
     
+## 9.6.
+
+Let be $r \subset \textbf{P}$ and $A,B \in r : A \neq B$. Demonstrate that for any $t \in \mathbb{R}$ exists a point $P_t \in r$ unique such $d(P_t,A) = \|t\|$ and $d(P_t,B) = \|t - d(A,B)\|$.
+
+<br>
+
+Consider $\gamma \in Isom(r,\mathbb{R})$ as the axiom $P3$ demands such $\gamma(A)=0$ and $\gamma(B) > 0$, we did see that this $\gamma$ is unique in the past exercise.
+
+Now, consider some $t \in \mathbb{R}$ then, since $\gamma$ is a biyection there are two unique points satisfying $\gamma^{-1}(t) = P_t, \gamma^{-1}(-t) = P_t' \in r$. So, satisfying $d(A,P_t) = \|t\|, d(A,P_t')=\|t\|$, there are at least two points in $r$.
+
+Now, consider $d(P_t,B) = \| \gamma(P_t) - \gamma(B)\|$, since $\gamma(B) > 0$ then is $d(A,B) = \gamma(B)$, hence for $P_t = \gamma^{-1}(t)$ is 
+
+$$d(P_t,B) = |t - d(A,B)|$$
+
+Until this point, we've demonstrated that there exists at least one point $P_t$ satisfying both conditions at the same time, the uniqueness is consecuence from the biyection and the uniquity of $\gamma$.
+
+
+<br>
+
+## 9.7.
+
+Let be $p \in \mathbb{R}$. Demonstrate that exists $H^1,H^2 \subset \mathbb{R}$ with the following properties:
+
+$$\begin{cases} H^1 \cup H^2 = \mathbb{R} - p \\ x,y \in H^i \implies [x,y] \subset H^i \\ x \in H^1, y \in H^2 \implies p \in [x,y] \end{cases}$$
+
+<br>
+
+Take $H^1 := \Set{ q \mid q < p}, H^2 := \Set{q \mid q > p} \subset \mathbb{R}$ and consider the metric space $(\mathbb{R},\delta_\mathbb{R})$. 
+
+- Then, naturally $(i)$ appears immediately since $p$ is not included in neither of the two and the total order in $\mathbb{R}$ allow us to include any other real in one of the two sets. 
+
+- The same applies to $(ii)$.
+
+    Let be $x,y \in H^1 \iff x,y < p \iff \begin{cases} p - x > 0 \\ p -y > 0\end{cases}$, let's also suppose that $x < y$ and consider some, then, consider some $q \in [x,y]$ with $q \neq x,y$ (the endpoints are already in $H^1$ by premise). 
+    
+    By definition of segment, and since $x < y$:
+
+    $$y - x = |q - x| + |q - y|$$
+
+    Since $q \neq x$ and $q \neq y$, each of $q - x$ and $q - y$ is either positive or negative, which gives four cases:
+
+    $$\begin{cases} y - x = (q - x) + (q - y) \implies q = y & \text{if } q > x, \ q > y \\ y - x = (q - x) + (y - q) & \text{if } q > x, \ q < y \\ y - x = (x - q) + (y - q) \implies q = x & \text{if } q < x, \ q < y \\ y - x = (x - q) + (q - y) \implies x = y & \text{if } q < x, \ q > y \end{cases}$$
+
+    The second case always holds, while the first, third and fourth contradict $q \neq y$, $q \neq x$ and $x < y$ respectively. Hence $x < q < y$. Now, let's calculate:
+     
+
+    $$\delta_\mathbb{R}(p,q) = \delta_\mathbb{R}(p,y) + \delta_\mathbb{R}(y,q) = p - y + y - q = p - q > 0 \iff p > q \iff q \in H^1$$
+
+    In fact, we could summarized the proof by relegating in the transitivity property of the total order in $\mathbb{R}$. In one hand; any point in a segment $q \in [x,y]$ is lesser (or greater) than one of the endpoints, let's say $q<y$ (or $x <q$). Then, if both endpoints are in the same set, by transitivity is $q < y < p$ (or $p < x < q$).
+
+
+
+- Let's approach $(iii)$, since $x \in H^1 \wedge y \in H^2 \iff x < p < y \iff \begin{cases}y - p > 0 \\ p -x > 0 \\ y - x > 0\end{cases}$, then is:
+
+    $$\delta_\mathbb{R}(y,x) =y - x = y - p + p - x = \delta_\mathbb{R}(y,p) + \delta_\mathbb{R}(p,x) \iff p \in [x,y]$$
+
+    <br>
+
+## 9.8.
+
+Prove that if a line $r \subset \textbf{P}$ does not contains any of the vertices of a triangle $\triangle \Set{A,B,C}$, then $r$ cannot cut all the sides of $\triangle \Set{A,B,C}$.
+
+<br>
+
+Observe that $A,B,C \notin r \iff A,B,C \in P -r \underbrace{=}_{P4, \ (i)} H^1 \cup H^2$ with $H^i : i = 1,2$ the halfplanes defined by the $P4$ axioms. 
+
+Then, there are three points for two sets, then one of the sets contaians more than one point by the pigeonhole principle, then a segment is always contained in one of the halfplanes of the line, and, by $P4, \ (ii)$ the intersection between the segment and the line is empty, thus $r$ never cut it.
+
+<br>
+
+## 9.9. 
+
+Let be $A,B \in \textbf{P} : A \neq B$ and $\gamma \in Isom(r_{AB}, \mathbb{R}) : \gamma(A) < \gamma(B)$ like $P3$, prove that $[A,B] := \Set{P \mid \gamma(A) \leq \gamma(P) \leq \gamma(B)}$
+
+<br>
+
+We do know that $[A,B] = \Set{ P : d(A,B) = d(A,P) + d(P,B)}$, and by the translation from $d$ to $\delta_\mathbb{R}$ given by $\gamma$ we have:
+
+$$d(A,B) = d(A,P) + d(P,B) \iff \gamma(B) - \gamma(A) = |\gamma(P)-\gamma(A)| + |\gamma(P)-\gamma(B)|$$
+
+Reached this point, we can reuse the argument used in $9.7. \ (ii)$, there are four posibilities and only one matchs $\|\gamma(P)-\gamma(A)\| = \gamma(P) - \gamma(A)$ and $\|\gamma(P)-\gamma(B)\| = \gamma(B)-\gamma(P)$ when $P \neq B \wedge P \neq A$. This define the sign of each difference and reveals the relative position of each one in $\mathbb{R}$. Hence:
+
+$$P \in [A,B] : P \neq A \wedge P \neq B \iff \gamma(A) < \gamma(P) < \gamma(B)$$
+
+The equivalence comes from the fact that the case is unique, so it proof both directions. Add the posibilite to be $P =A \wedge P = B$ and you get the equivalence of the statement.
+
+<br>

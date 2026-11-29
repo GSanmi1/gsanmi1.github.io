@@ -14,13 +14,17 @@ lang: en
 
 1. Introduction.
 2. Euclidean Division: Reminder.
-- 2.1. Euclidean division.
-- 2.2. Reminder: Definition.
+    - 2.1. Euclidean division.
+    - 2.2. Reminder: Definition.
 
 3. Definition of $\mathbb{Z}/n\mathbb{Z}$.
-- 3.1. Congruence as an equivalence relation.
-- 3.2. Remainder class.
-- 3.3. Quotient Set of $\mathbb{Z}/n\mathbb{Z}$.
+    - 3.1. Congruence as an equivalence relation.
+    - 3.2. Remainder class.
+    - 3.3. Quotient Set of $\mathbb{Z}/n\mathbb{Z}$.
+
+4. Great Common Divisor theorem.
+    - 4.1. Addition class in $\mathbb{Z}/n\mathbb{Z}$.
+    
     <br>
 
 # 1. Introduction. 
@@ -113,6 +117,7 @@ The GCD (Great Common Divisor) theorem is one of the most important theorems in 
 <br>
 
 ## 4.1. Addition class in $\mathbb{Z}/n\mathbb{Z}$.
+
 
 
 <br>

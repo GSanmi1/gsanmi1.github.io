@@ -197,4 +197,3 @@ Let $f$ be continous over $[a,b]$ and differentiable over $(a,b)$:
 Observe that by the mean value theorem, since $f'(x) > 0$ (or $< 0$), then $f(b)>f(a)$ ( or $< f(a)$), observe that, eventually, the slop of the tangent line at each point of the interval is positive (negative) so the function always increase (decrease).
 
 <br>
-
