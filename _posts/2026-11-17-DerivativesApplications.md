@@ -12,7 +12,21 @@ lang: en
 
 # 0. Index.
 
+1. Introduction.
+2. MaximaandMinima.
+    - 2.1.Definition:AbsoluteExtrema.ExtremeValureTheorem.
+    - 2.2.Definition:LocalExtrema.
+    - 2.3.Definition:CriticalPoints.Fermat'stheorem.
+    - 2.4.Problem-solvingstrategy.
 
+3. MeanValueTheorem'stheorem.
+    - 3.1.Rolle'stheorem.
+    - 3.2.MeanValueTheorem.
+    - 3.3.ImplicationsoftheMeanValueTheorem.
+        - 3.3.1.Functionswithaderivateofzero.
+        - 3.3.2.ConstantdifferenceTheorem.
+        - 3.3.3.Increasinganddecreasingfunctions.
+        
 <br>
 
 # 1. Introduction.
