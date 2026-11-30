@@ -55,7 +55,7 @@ $$\forall g \in Isom(\textbf{P})(g(A)=A \wedge g(B) = B \implies g(r) = g(r_{AB}
 
 So $g$ fix $r$ in this conditions. 
 
-Now, consider $X$, we do know that in $r$ for any $t \in \mathbb{R}$ exists exactly one point $X \in r : d(A,X) = \||t\||$ and $d(X,B) = \|t - d(A,B)\|$ (exercise $9.6$). Then, observe that by above is $g(X) \in r$ and $g(X)$ satisfy:
+Now, consider $X$, we do know that in $r$ for any $t \in \mathbb{R}$ exists exactly one point $X \in r : d(A,X) = \|t\|$ and $d(X,B) = \|t - d(A,B)\|$ (exercise $9.6$). Then, observe that by above is $g(X) \in r$ and $g(X)$ satisfy:
 
 $$\begin{cases}d(X,A) = d(g(X),g(A)) = d(g(X),A) \\ d(X,B) = d(g(X),g(B)) = d(g(X),B) \end{cases}$$
 

@@ -2,7 +2,7 @@
 layout: post
 title: "Modular Arithmetic"
 subtitle: "Greatest Common Divisor, Extended GCD, Modular Arithmetic, Modular Inverting, Quadratic Residues, Legendrel Symbol, Modular Square Root, Remainder Theorem, Adrien's Sings, Modular Binomials."
-date: 2026-06-17 09:00:00 +0000
+date: 2026-11-20 09:00:00 +0000
 categories: ['Number Systems']
 tags: ['Maths']
 author: German Sanmi
@@ -118,6 +118,11 @@ The GCD (Great Common Divisor) theorem is one of the most important theorems in 
 
 ## 4.1. Addition class in $\mathbb{Z}/n\mathbb{Z}$.
 
+Fix again some $n\geq 1$ and $a \in \mathbb{Z}$, then we build the set of copies from $n$ and $a$:
 
+$$a\mathbb{Z} + n\mathbb{Z} := \Set{ka + ln \mid k,l \in \mathbb{Z}}$$
+
+Observe that from $p$ making $a = 0$ we retrieve our $p$ congruence class modulo $n$; $p + n \mathbb{Z}$.
 
 <br>
+
