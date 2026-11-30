@@ -100,7 +100,7 @@ Then, isometries are a equivalence relation we let us to divide $Isom(\textbf{P}
 
 <br>
 
-## 2.4. Theorem 3.4. Conjugate isometries preserve fix structures.
+## 2.4. Theorem 3.4. Conjugate isometries preserve fixed structures.
 
 In order to finish the notion of conjugate isometries, let's see that conjugate isometries preserves the fixed structutes. Let be $g,g' \in Isom(\textbf{P}) : g \simeq g'$, then, if $g(X) = X \implies g'(X) = h (g(h^{-1}(X))) = h(h^{-1}(X)) = X$ and this applies to invariant subsets and fixed points.
 
