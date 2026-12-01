@@ -45,7 +45,7 @@ As an example of the use of this terminology, in the post before (point $6.1$ ,T
 
 Let's see a special case in which fixed points and fixed sets relate between them. We did say before that this two notions are not related in a direct way adn we use the reflexion to ilustrate it an isometry that fix a set do not necesarily fix each point of the set.
 
-We are gonna see now that any isometry that fix two points of a line necesarily fix the line it self as a set and any other point of the line by the way, we will say that it strictly fix the line. Quicly, let be $g \in Isom(\textbf{P})$, a line $r$ and $A,B \in r : A \neq B \wedge g(A) = A \wedge g(B) = B$, then $\forall X(X \in r \implies g(X) = X)$. 
+We are gonna see now that **any isometry that fix two points of a line necesarily fix the line it self as a set and any other point of the line by the way**, we will say that it strictly fix the line. Quicly, let be $g \in Isom(\textbf{P})$, a line $r$ and $A,B \in r : A \neq B \wedge g(A) = A \wedge g(B) = B$, then $\forall X(X \in r \implies g(X) = X)$. 
 
 <br>
 
@@ -115,7 +115,7 @@ Thus, we can say that:
 
 # 3. Isometries of the plane.
 
-## 3.1. Recalling reflexions.
+## 3.1. Reflexions.
 
 We are now going to recall the fundamental properties of the axial reflexion. Let be $r$ a line of the plane, then the axial reflexion of axis $r$, $\sigma_r$ has the following properties:
 
@@ -127,4 +127,39 @@ We are now going to recall the fundamental properties of the axial reflexion. Le
     $$\forall X(r_{X\sigma_r(X)}\perp r \wedge mid[X,\sigma_r(X)] \in r)$$
 
 An isometry with this all four properties is called reflexion of axis $r$ and is uniquely determined by $r$.
+
+<br>
+
+## 3.2. Theorem 3.6. Characterization of the isometry fixing two points.
+
+We are going to see that an isometry that fix two points is an axis reflexion or the identity. Formally:
+
+$$\forall g \in Isom(\textbf{P}) \forall A,B: A\neq B \ \Big([g(A) = A \wedge g(B)=B] \implies [g=\sigma_{r_{AB}} \oplus g = id_\textbf{P}]\Big)$$
+
+Note immediately that, by $2.2$ is $g(X) = X \quad \forall X \in r$, then the solution is to find what $g$ does with any $Y \in \textbf{P} - r$. Observe that, let be $l \perp r : Y \in l$, then $g(M) = M \in r \cap l$ and, since orthogonality is also preserved by isometries, $g(l)$ is the orthogonal line to $r$ at $M$, hence $g(l) = l$, then $g(Y) \in l : d(g(Y),M) = d(Y,M)$, in this context it can only be, by the distance of $g(Y)$ to $Y$ and $mid[g(Y),Y]$, $g(Y)=Y$ or $g(Y)=\sigma_r(Y)$.
+
+Note that $\sigma_r(Y)$ swap half-planes and $id$ do not, it can only be $g(Y)=Y \quad \forall Y \in \textbf{P} -r$ or $g(Y) = \sigma_r(Y) \quad \forall Y \in \textbf{P} - r$. 
+
+<br>
+
+## 3.3. Corolary 3.7: Distinction between isometries of the plane.
+
+As an immediate consecuence of the theorem before:
+
+$$\forall g \in Isom(\textbf{P}) \forall A_1,A_2,A_3: \neg Al(A_1,A_2,A_3) \big(g(A_i) = A_i \quad i=1,2,3 \implies g = id_{\textbf{P}}\big)$$
+
+Then, we state a criteria to say whether two isometries are in fact the same:
+
+$$\forall g,h \in Isom(\textbf{P}) \forall A_1,A_2,A_3 : \neg Al(A_1,A_2,A_3)\big(g = h \iff  g \circ h^{-1}(A_i)=A_i \quad i=1,2,3\big)\iff$$
+
+$$\iff \forall g,h \in Isom(\textbf{P}) \forall A_1,A_2,A_3 : \neg Al(A_1,A_2,A_3)\big(g \neq h \iff  \exists i \in \Set{1,2,3} : g \circ h^{-1}(A_i) \neq A_i\big)$$
+
+Then, we would say that two isometries of the plane are the same (or different) when do and undo using one at each do not return to the same point for at least one point.
+
+<br>
+
+## 3.4. Rotation and Traslations.
+
+
+
 <br>

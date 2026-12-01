@@ -1012,7 +1012,7 @@ In brief terms, compactness is the topological abstraction of finitness, underst
 
 Note that any finite set is compact, and that a finite set has properties that some infinite set loss, like for example, the reachness of the maximum in the set. Compactness property isolate those infinite sets which mantain thoses properties.
 
-<br>SS
+<br>
 
 ### 4.3.1. Topology prolegomena.
 
