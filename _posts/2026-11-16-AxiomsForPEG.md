@@ -44,7 +44,35 @@ lang: en
         - 6.1.4. Half-planes and Rays.
     - 6.2. Axioms about isometries of the plane.
         - 6.2.1. Axiom $P5$. Movility Axiom. Definition 2.19: Congruent Figures.
+        - 6.2.2. Axiom $P6$: Reflexion axiom. Definition and properties.
 
+7. Orthogonality.
+    - 7.1. Definition.
+    - 7.2. Properties of orthogonal lines.
+        - 7.2.1. Isometries preserve orthogonality.
+        - 7.2.2. Theorem 2.25. Characterization of the line orthogonal to other one.
+        - 7.2.3. Theorem 2.26: Orthogonality is a simetric relation. Characterization of the orthogonal line.
+        - 7.2.4. Theorem 2.27: Uniquity of the orthogonal line to other one passing through a point.
+        - 7.2.5. Corolary 2.28: Uniquity of the axis reflexion.
+        - 7.2.6. Theorem 2.29: Extensión of 2.27 to the point of intersection.
+    - 7.3. Perpendicular Bisector.
+
+8. Parallelism.
+    - 8.1. Introduction: Exercise 2.2.
+    - 8.2. Teorema 2.31. Existance of the parallel line to other passing through a point.
+    - 8.3. Axiom P7: Uniquity of the parallel line.
+
+9. Summary & Exercises.
+    - 9.1. Axioms Summary.
+    - 9.2. Exercises
+        - 9.2.3.
+        - 9.2.4.
+        - 9.2.5.
+        - 9.2.6.
+        - 9.2.7.
+        - 9.2.8.
+        - 9.2.9.
+        
     <br>
 
 # 1. Introduction.
@@ -72,6 +100,7 @@ $$\boxed{\text{ Axiom P1: } (\textbf{P},d) \text{ is a metric space}}$$
 <br>
 
 # 3. Lines.
+
 
 In [metric space's](https://gsanmi1.github.io/posts/2026/11/09/MetricSpaces/) post we discuss the concepts of segments and alignment. We will know extrapolate them in $\textbf{P}$ defining the *line* object.
 

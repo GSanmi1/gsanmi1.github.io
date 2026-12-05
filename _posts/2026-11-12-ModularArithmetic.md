@@ -94,7 +94,7 @@ Let's see this relation is an equivalence relation in $\mathbb{Z}$. The followin
 
 An equivalence relation declares certain elements to be indistinguishable. Along with an equivalence relation there are the class of $a$; $[a]$; which is the set of everything that is indistinguishable from $a$ from the relation perspective. In this case; 
 
-$$[a]= a + n\mathbb{Z}:= \Set{b \in \mathbb{Z} \mid b \equiv a \pmod n} = \Set{b \in \mathbb{Z} \mid b = a+kn : k \in \mathbb{Z} }$$
+$$[a]_n= a + n\mathbb{Z}:= \Set{b \in \mathbb{Z} \mid b \equiv a \pmod n} = \Set{b \in \mathbb{Z} \mid b = a+kn : k \in \mathbb{Z} }$$
 
 Or simply: $a + n\mathbb{Z}:= \Set{a+kn : k \in \mathbb{Z}}$, the multiples of $n$ shifted $a$ unities.
 
@@ -104,7 +104,7 @@ Or simply: $a + n\mathbb{Z}:= \Set{a+kn : k \in \mathbb{Z}}$, the multiples of $
 
 Observe directly that since the remainder is a non-negative integer smaller than $n$, there are exactly $n$ relation class clustered in the quotient set:
 
-$$\mathbb{Z}/n\mathbb{Z} := \Set{[0],[1]\ldots,[n -1]}$$
+$$\mathbb{Z}/n\mathbb{Z} := \Set{[0]_n,[1]_n\ldots,[n -1]_n}$$
 
 Note then that the modulo let us to decompse an infinite set as $\mathbb{Z}$ in a finite number of distinct parts, the equivalence class relative to a fixed integer. (Note that here the Euclid Division still plays an important role, the existance of the remainder assert the existance of each class and the uniquity asserts that there are no repeated class.)
 
@@ -122,7 +122,18 @@ Fix again some $n\geq 1$ and $a \in \mathbb{Z}$, then we build the set of copies
 
 $$a\mathbb{Z} + n\mathbb{Z} := \Set{ka + ln \mid k,l \in \mathbb{Z}}$$
 
-Observe that from $p$ making $a = 0$ we retrieve our $p$ congruence class modulo $n$; $p + n \mathbb{Z}$.
+Observe that from $p$ making $a = 0$ we retrieve our $p$ congruence class modulo $n$; $p + n \mathbb{Z}$. Note that in $\mathbb{Z}/n\mathbb{Z}$, $a\mathbb{Z} + n\mathbb{Z}$ became the class of the multiples of $a$ modulo $n$:
+
+$$a\mathbb{Z} + n\mathbb{Z} = \bigcup_{k \in \mathbb{Z}}[ak]_n$$
 
 <br>
 
+Let's prove that:
+
+- $a\mathbb{Z} + n\mathbb{Z}$ only depends on the class $[a]$.
+
+    Let's see that $a' \in $ $a\mathbb{Z} + n\mathbb{Z} \iff \exists k: [a'k]\subset a\mathbb{Z} + n\mathbb{Z} \iff$
+
+    <br>
+
+    

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Isometries of the plane."
-subtitle: "Invariants subsets, Reflexions, Translations, Rotations, "
+subtitle: "Invariants subsets, Reflections, Translations, Rotations, "
 date: 2026-11-29 09:00:00 +0000
 categories: ['Geometría Básica']
 tags: ['Maths']
@@ -43,7 +43,7 @@ As an example of the use of this terminology, in the post before (point $6.1$ ,T
 
 ## 2.2. Isometries and fixed lines.
 
-Let's see a special case in which fixed points and fixed sets relate between them. We did say before that this two notions are not related in a direct way adn we use the reflexion to ilustrate it an isometry that fix a set do not necesarily fix each point of the set.
+Let's see a special case in which fixed points and fixed sets relate between them. We did say before that this two notions are not related in a direct way adn we use the reflection to ilustrate it an isometry that fix a set do not necesarily fix each point of the set.
 
 We are gonna see now that **any isometry that fix two points of a line necesarily fix the line it self as a set and any other point of the line by the way**, we will say that it strictly fix the line. Quicly, let be $g \in Isom(\textbf{P})$, a line $r$ and $A,B \in r : A \neq B \wedge g(A) = A \wedge g(B) = B$, then $\forall X(X \in r \implies g(X) = X)$. 
 
@@ -115,24 +115,24 @@ Thus, we can say that:
 
 # 3. Isometries of the plane.
 
-## 3.1. Reflexions.
+## 3.1. Reflections.
 
-We are now going to recall the fundamental properties of the axial reflexion. Let be $r$ a line of the plane, then the axial reflexion of axis $r$, $\sigma_r$ has the following properties:
+We are now going to recall the fundamental properties of the axial reflection. Let be $r$ a line of the plane, then the axial reflection of axis $r$, $\sigma_r$ has the following properties:
 
 - Fix each point of the axis: $\forall X( X \in r \implies \sigma_r(X) = X)$.
-- The composition with himself gives the identity: $\sigma_r \circ \sigma_r = id$.
+- The composition with himself gives the identity: $\sigma_r \circ \sigma_r = id$. This means that $mid[X,\sigma_r(X)] \in r \quad \forall X$.
 - Exchanges the half-planes of the axis: $\sigma_r(H^i) = H^j : i,j \in \Set{1,2} \wedge i \neq j$.
-- The image of any point through the reflexion is in a orthogonal line with the original point whose midpoint lies in the axis:
+- The image of any point through the reflection is in a orthogonal line with the original point whose midpoint lies in the axis:
 
     $$\forall X(r_{X\sigma_r(X)}\perp r \wedge mid[X,\sigma_r(X)] \in r)$$
 
-An isometry with this all four properties is called reflexion of axis $r$ and is uniquely determined by $r$.
+An isometry with this all four properties is called reflection of axis $r$ and is uniquely determined by $r$.
 
 <br>
 
 ## 3.2. Theorem 3.6. Characterization of the isometry fixing two points.
 
-We are going to see that an isometry that fix two points is an axis reflexion or the identity. Formally:
+We are going to see that an isometry that fix two points is an axis reflection or the identity. Formally:
 
 $$\forall g \in Isom(\textbf{P}) \forall A,B: A\neq B \ \Big([g(A) = A \wedge g(B)=B] \implies [g=\sigma_{r_{AB}} \oplus g = id_\textbf{P}]\Big)$$
 
@@ -160,6 +160,74 @@ Then, we would say that two isometries of the plane are the same (or different) 
 
 ## 3.4. Rotation and Traslations.
 
-
+Having clear the notion of reflection and parallalel lines, then let's introduce the concepts of *rotation* and *traslation*.
 
 <br>
+
+### 3.4.1. Rotation.
+
+Strictly, in plane geometry, we denote as a *rotation* to any isometry which fix only one point in the plane.
+
+$$\rho \in Isom(\textbf{P}) \text{ is a rotation } \iff \exists ! C \in \textbf{P} : \rho(C)=C$$
+
+And we call $\rho$ rotation of center $C$; $\rho_C$.
+
+<br>
+
+### 3.4.2. Theorem 3.9. Rotations caracterization.
+
+We are going to see now that any rotation is described in terms of reflections of two secant lines. Specifically, let be $\rho \in Isom(\textbf{P})$ a rotation with center $C$, then:
+
+$$\forall (\text{ line } a:C \in a) \ \exists! (\text{ lines }b,b': C \in b,b') : \rho = \sigma_b \sigma_a = \sigma_a \sigma_b $$
+
+<br>
+
+Let's start checking that since $C \in b,b' \implies \sigma_a \sigma_b(C) = C$, so they do fix $C$.
+
+Now, consider $P \in a - \Set{C}$, note $P \neq C \implies \rho(P) \neq P$ and we can consider the non-trivial segment $[P,\rho(P)]$ without knowing where $\rho(P)$ is. Consider $b=m_{P\rho(P)}$, note that $d(C,P) = d(\rho(C),\rho(P)) = d(C,\rho(P)) \iff C \in b$.
+
+Thus, by $3.2$ (theorem 3.6), $\sigma_b \circ p$ fix two distinct points of $a$ so is $\sigma_b \circ \rho = \sigma_a$ or $\sigma_b \circ \rho = id_\textbf{P}$, but, since $\rho$ doesn't fix more points, it cannot be the second case, otherwise it should be $\sigma_b = \rho$ and it would fix any point in $b$.
+
+Then composing through the left by $\sigma_b$ is $\rho = \sigma_b \circ \sigma_a$.
+
+<br>
+
+Observe that $\rho^{-1}$ is a rotation as well, since is an isometry and by $\rho$ it can only fix one single point in $\textbf{P}$, hence, applying the same reasoning to $p^{-1}$ we can ensure the existance of $b': C \in b'$ such $\rho^{-1} = \sigma_{b'}\sigma_a \iff \rho = \sigma_a\sigma_{b'}$
+
+<br>
+
+Both lines are unique, observe that if is $c$ a line satisfying $\sigma_c \sigma_a = \rho$ (equivalently to $\sigma_a \sigma_c = \rho$) then, composing by $\sigma_a$ from the right:
+
+$$\sigma_c  \sigma_a = \rho = \sigma_b \sigma_a \iff \sigma_c = \sigma_b \iff c = b$$
+
+<br>
+
+## 3.5. Translations.
+
+Now, we are going to define what a *translation* is. Geometrically speaking, a translation over the plane is any isometry with no fixed points but leaving as invariant subset only some certain equivalence class of parallel lines.
+
+We remember that parallelism in $\textbf{P}$ is an equivalence relation and if $r$ is a line, then we call $[r]_\sim = \Set{l : l \mid \mid r}$ to the parallel class of $r$, which are the set of all the lines of the plane parallel to $c$.
+
+$$\tau \in Isom(\textbf{P}) \text{ is a traslation } \iff \exists ! [r]_\sim: (\tau(l)=l \quad \forall l \in [r]_\sim)$$
+
+<br>
+
+Note that, let's pick $r$ from $[r]_\sim$ and take some $X \in \textbf{P} - r$, then by the axiom $P7$, there is a unique line $l \in [r]_\sim : X \in l$ and by definition $\tau(X) \in l$ since $l \mid \mid r$ then  is $[X,\tau(X)] \cap r = \varnothing$, so by $P4, \ (ii)$ is $\tau(H_r^i) = H_r^i : i=1,2$. And since $r$ is arbitrary is:
+
+$$\tau(H_r^i) = H_r^i : i=1,2 \quad \forall r \in [r]_\sim$$
+
+<br>
+
+### 3.5.1. Exercise 3.1: Caracterization of traslations.
+
+We are now going to see that traslations can also be described in terms of reflections. Let be $\tau$ a traslation of the line $r$ class, then:
+
+$$\forall (\text{ line } a \perp r) \ \exists! (\text{ lines }b,b':b,b' \perp r,') : \tau = \sigma_b \sigma_a = \sigma_a \sigma_b$$
+
+<br>
+
+Given some $\tau \in Isom(\textbf{P}): \tau(l)=l \quad \forall l \in [c]$ and some $a \perp c$. Then, take $A \in \textbf{P} : a \perp_A c$ and consider the line $r  = \tau(a)$, then consider the line $b \perp_M c : M =mid[A, \tau(A)]$. Note that since $\sigma_b(M) = M$ and both $\sigma_b$ and $\tau$ preserves $c$, then $\sigma_b(A)$ and $\tau(A)$ are two points on $c$ at the same distance from $M$ than $A$, distinct from $A$ (since $A \notin b$ and $\tau$ doesnt fix points), so $\sigma_b(A) = \tau(A) \iff \sigma_b \circ \tau (A) = A$
+
+In fact, for any other point $A' \in a : A' \neq A$, by the axiom $P7$ we can consider the paralel line $c' \in [c] : A' \in c'$, since distances are preserved, $d(A,\tau(A)) = d(A', \tau(A')) \implies \tau(A') \in r$ and $b \perp_{M'} c' : M' = mid[A',\tau(A')]$ (remember that $b = m_{A\tau(A)}$ by the uniquity of the orthogonal line to other in a point) and again $\sigma_b \circ \tau(A') =A'$.
+
+Thus, $\sigma_b \circ \tau = \sigma_a \oplus \sigma_b \circ \tau = id_\textbf{P}$ but the second is discarded because it would mean $\tau = \sigma_b$ but $\tau$ does not fix any point at all. So $\tau = \sigma_b \sigma_a$ (remember that $\sigma_b ^{-1} = \sigma_b$ because $\sigma_b \circ \sigma_b = id$).
