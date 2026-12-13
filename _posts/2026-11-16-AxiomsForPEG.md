@@ -768,7 +768,7 @@ Observe immeditely that $M_{AB}$ as a set is the line orthogonal to $r_{AB}$; $M
 
 <br>
 
-# 8. Parallel.
+# 8. Parallelism.
 
 ## 8.1. Introduction: Exercise 2.2.
 
@@ -837,9 +837,32 @@ Observe that since $m_{AB} \perp m_{BC}$ and $l \mid \mid m_{AB}$ then $l \perp 
 
 <br>
 
-# 9. Exercises.
+# 9. Summary & Exercises.
 
-## 9.3.
+## 9.1. Axioms Summary.
+
+In chapter $1$, we see that $(\textbf{P},d)$ is a metric space; this is a non-empty set of points and function that takes two points and measure some non-negative, simetric and triangular property between them assigning it a real number.
+
+In this chapter, chapter $2$, we introduce the plane axioms $P1-P7$, and some important concepts in order to force the metric space to particulary as plane, this is as a space with a two-dimensional shape.
+
+<br>
+
+- $(P1)$ Tell us that $(\textbf{P},d)$ is a metric space. Then, in $(\textbf{P},d)$ we define the line as the simpliest form of continue metric space, which is the structure that appears when you consider the alignment in the most extensive form.
+
+- $(P2)$ Tell us that $(\textbf{P},d)$ is more than a line, this is, that in $(\textbf{P},d)$ fits two lines or more by ensuring the existance of three non-alignment points.
+
+- $(P3)$ Ensures that the notion we stated as lines in $\textbf{P}$ is isometric to $\mathbb{R}$. Then, leveraging this fact we present the notion of the midpoint which always exists (uniquely) between two points in $\mathbb{R}$ and is transported to $\textbf{P}$ through the line passing through any two distinct points.
+
+- $(P4)$ Is what introduce flatness in $\textbf{P}$ by ensuring that there is no way to go around a line; to pass through it means to cut it. As use example of this axiom the Pasch's Axiom is presented.
+
+- $(P5)$ Formalizes the "movement" inside the plane. Basically, it ensures that for any estructure coincident in the distance between his points exists an isometry that moves one to other.
+
+    Let's observe that this 
+
+
+## 9.2. Exercises.
+
+### 9.2.3.
 
 **Let be $A,B,C \in r, A \neq C, \gamma \in \mathbb{R}^r$ as in $P3$, then is**
 
@@ -861,7 +884,7 @@ Now, since $\gamma$ is an isometry (biyective); $A \neq C \iff \gamma(A) \neq \g
 
 <br>
 
-## 9.4.
+### 9.2.4.
 
 **Demonstrate using the $P3$ axiom that exists $C$ unique such $B = mid[A,C]$**
 
@@ -874,7 +897,7 @@ Note that, since the equation has solution our $C \in r_{AB}$ exists, and since 
 
 <br>
 
-## 9.5. 
+### 9.2.5.
 
 Let be $r \subset \textbf{P}$ and $A,B \in r : A \neq B$ then:
 
@@ -899,7 +922,7 @@ Let be $r \subset \textbf{P}$ and $A,B \in r : A \neq B$ then:
 
     <br>
     
-## 9.6.
+### 9.2.6.
 
 Let be $r \subset \textbf{P}$ and $A,B \in r : A \neq B$. Demonstrate that for any $t \in \mathbb{R}$ exists a point $P_t \in r$ unique such $d(P_t,A) = \|t\|$ and $d(P_t,B) = \|t - d(A,B)\|$.
 
@@ -918,7 +941,7 @@ Until this point, we've demonstrated that there exists at least one point $P_t$ 
 
 <br>
 
-## 9.7.
+### 9.2.7.
 
 Let be $p \in \mathbb{R}$. Demonstrate that exists $H^1,H^2 \subset \mathbb{R}$ with the following properties:
 
@@ -957,7 +980,7 @@ Take $H^1 := \Set{ q \mid q < p}, H^2 := \Set{q \mid q > p} \subset \mathbb{R}$ 
 
     <br>
 
-## 9.8.
+### 9.2.8.
 
 Prove that if a line $r \subset \textbf{P}$ does not contains any of the vertices of a triangle $\triangle \Set{A,B,C}$, then $r$ cannot cut all the sides of $\triangle \Set{A,B,C}$.
 
@@ -969,7 +992,7 @@ Then, there are three points for two sets, then one of the sets contaians more t
 
 <br>
 
-## 9.9. 
+### 9.2.9.
 
 Let be $A,B \in \textbf{P} : A \neq B$ and $\gamma \in Isom(r_{AB}, \mathbb{R}) : \gamma(A) < \gamma(B)$ like $P3$, prove that $[A,B] := \Set{P \mid \gamma(A) \leq \gamma(P) \leq \gamma(B)}$
 

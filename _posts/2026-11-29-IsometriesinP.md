@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Isometries of the plane."
+title: "\text{Isom}etries of the plane."
 subtitle: "Invariants subsets, Reflections, Translations, Rotations, "
 date: 2026-11-29 09:00:00 +0000
 categories: ['Geometría Básica']
@@ -16,9 +16,9 @@ lang: en
 
 # 1. Introduction.
 
-In this chapter we are going to approach isometries of $\textbf{P}$ in a fenomenologic way, this is, distinguishing between them by means of their effects on points in the plane.
+In this chapter we are going to approach \text{Isom}etries of $\textbf{P}$ in a fenomenologic way, this is, distinguishing between them by means of their effects on points in the plane.
 
-We will say that is suggestionable to keep in mind that isometries formalize the idea of "move" following the logical structure of the geometry.
+We will say that is suggestionable to keep in mind that \text{Isom}etries formalize the idea of "move" following the logical structure of the geometry.
 
 <br>
 
@@ -37,21 +37,21 @@ Observe that to be a fixed subset is not required to fix al the elements of the 
 
 <br>
 
-As an example of the use of this terminology, in the post before (point $6.1$ ,Theorem $2.18$) we did see that isometries of the plane fixs lines or segments.
+As an example of the use of this terminology, in the post before (point $6.1$ ,Theorem $2.18$) we did see that \text{Isom}etries of the plane fixs lines or segments.
 
 <br>
 
-## 2.2. Isometries and fixed lines.
+## 2.2. \text{Isom}etries and fixed lines.
 
-Let's see a special case in which fixed points and fixed sets relate between them. We did say before that this two notions are not related in a direct way adn we use the reflection to ilustrate it an isometry that fix a set do not necesarily fix each point of the set.
+Let's see a special case in which fixed points and fixed sets relate between them. We did say before that this two notions are not related in a direct way adn we use the reflection to ilustrate it an \text{Isom}etry that fix a set do not necesarily fix each point of the set.
 
-We are gonna see now that **any isometry that fix two points of a line necesarily fix the line it self as a set and any other point of the line by the way**, we will say that it strictly fix the line. Quicly, let be $g \in Isom(\textbf{P})$, a line $r$ and $A,B \in r : A \neq B \wedge g(A) = A \wedge g(B) = B$, then $\forall X(X \in r \implies g(X) = X)$. 
+We are gonna see now that **any \text{Isom}etry that fix two points of a line necesarily fix the line it self as a set and any other point of the line by the way**, we will say that it strictly fix the line. Quicly, let be $g \in \text{Isom}(\textbf{P})$, a line $r$ and $A,B \in r : A \neq B \wedge g(A) = A \wedge g(B) = B$, then $\forall X(X \in r \implies g(X) = X)$. 
 
 <br>
 
 Observe that this is an immediate consecuence from the fact that the lines (and by the lines we mean any point of a line) are enterely determinated by two of his points, hence: $\forall \text{ line } r \forall A,B ([A,B \in r \wedge A \neq B]\implies r = r_{AB})$, then:
 
-$$\forall g \in Isom(\textbf{P})(g(A)=A \wedge g(B) = B \implies g(r) = g(r_{AB}) = r_{g(A)g(B)} =r_{AB})$$
+$$\forall g \in \text{Isom}(\textbf{P})(g(A)=A \wedge g(B) = B \implies g(r) = g(r_{AB}) = r_{g(A)g(B)} =r_{AB})$$
 
 So $g$ fix $r$ in this conditions. 
 
@@ -63,15 +63,15 @@ Then, since the point in $r$ satisfying the conditions is unique, it must be $g(
 
 <br>
 
-## 2.3. Definition 3.3: Equivalence relation of conjugate isometries.
+## 2.3. Definition 3.3: Equivalence relation of conjugate \text{Isom}etries.
 
-We are going to present the notion of conjugate isometries which formalizes the equivalence between isometries neglecting perspectives.
+We are going to present the notion of conjugate \text{Isom}etries which formalizes the equivalence between \text{Isom}etries neglecting perspectives.
 
 <br>
 
-First, let be $g,g'\in Isom(\textbf{P})$, then we say that:
+First, let be $g,g'\in \text{Isom}(\textbf{P})$, then we say that:
 
-$$g, g' \text{ are conjugates } (g \simeq g') \iff \exists h \in Isom(\textbf{P}) : g' = h \circ g \circ h^{-1}$$
+$$g, g' \text{ are conjugates } (g \simeq g') \iff \exists h \in \text{Isom}(\textbf{P}) : g' = h \circ g \circ h^{-1}$$
 
 Then, the notion is easy to read; $g$ and $g'$ produces the same movement in $\textbf{P}$ considering a context comming from a third part $h$. So $g'$ performs as $g$ applying $h$ and then undoing it. 
 
@@ -88,21 +88,21 @@ Let's see that is a equivalent relation:
 - $g \simeq g$ since $g = id \circ g \circ id$.
 - $g \simeq g' \implies  g' \simeq g$ since $g' = h \circ g \circ h^{-1} \iff h^{-1} \circ g' \circ h = g$. 
 
-    Remeber that $h \in Isom(\textbf{P}) \implies (h^{-1} \in Isom(\textbf{P}) \wedge h = (h^{-1})^{-1})$
+    Remeber that $h \in \text{Isom}(\textbf{P}) \implies (h^{-1} \in \text{Isom}(\textbf{P}) \wedge h = (h^{-1})^{-1})$
 
-- $g \simeq g' \wedge g' \simeq g'' \implies g \simeq g''$, is a consecuence from the fact that isometries composition form isometries any time aswell and that $(Isom(\textbf{P}),\circ)$ is a group:
+- $g \simeq g' \wedge g' \simeq g'' \implies g \simeq g''$, is a consecuence from the fact that \text{Isom}etries composition form \text{Isom}etries any time aswell and that $(\text{Isom}(\textbf{P}),\circ)$ is a group:
 
     $$g'' = h \circ g' \circ h^{-1} = h' \circ (h \circ g \circ h^{-1}) \circ (h')^{-1} = (h' \circ h) \circ  g \circ (h^{-1} \circ (h')^{-1})$$
 
     <br>
 
-Then, isometries are a equivalence relation we let us to divide $Isom(\textbf{P})$ in a finite number of types of isometries.
+Then, \text{Isom}etries are a equivalence relation we let us to divide $\text{Isom}(\textbf{P})$ in a finite number of types of \text{Isom}etries.
 
 <br>
 
-## 2.4. Theorem 3.4. Conjugate isometries preserve fixed structures.
+## 2.4. Theorem 3.4. Conjugate \text{Isom}etries preserve fixed structures.
 
-In order to finish the notion of conjugate isometries, let's see that conjugate isometries preserves the fixed structutes. Let be $g,g' \in Isom(\textbf{P}) : g \simeq g'$, then, if $g(X) = X \implies g'(X) = h (g(h^{-1}(X))) = h(h^{-1}(X)) = X$ and this applies to invariant subsets and fixed points.
+In order to finish the notion of conjugate \text{Isom}etries, let's see that conjugate \text{Isom}etries preserves the fixed structutes. Let be $g,g' \in \text{Isom}(\textbf{P}) : g \simeq g'$, then, if $g(X) = X \implies g'(X) = h (g(h^{-1}(X))) = h(h^{-1}(X)) = X$ and this applies to invariant subsets and fixed points.
 
 <br>
 
@@ -113,7 +113,7 @@ Thus, we can say that:
 
     <br>
 
-# 3. Isometries of the plane.
+# 3. \text{Isom}etries of the plane.
 
 ## 3.1. Reflections.
 
@@ -126,35 +126,35 @@ We are now going to recall the fundamental properties of the axial reflection. L
 
     $$\forall X(r_{X\sigma_r(X)}\perp r \wedge mid[X,\sigma_r(X)] \in r)$$
 
-An isometry with this all four properties is called reflection of axis $r$ and is uniquely determined by $r$.
+An \text{Isom}etry with this all four properties is called reflection of axis $r$ and is uniquely determined by $r$.
 
 <br>
 
-## 3.2. Theorem 3.6. Characterization of the isometry fixing two points.
+## 3.2. Theorem 3.6. Characterization of the \text{Isom}etry fixing two points.
 
-We are going to see that an isometry that fix two points is an axis reflection or the identity. Formally:
+We are going to see that an \text{Isom}etry that fix two points is an axis reflection or the identity. Formally:
 
-$$\forall g \in Isom(\textbf{P}) \forall A,B: A\neq B \ \Big([g(A) = A \wedge g(B)=B] \implies [g=\sigma_{r_{AB}} \oplus g = id_\textbf{P}]\Big)$$
+$$\forall g \in \text{Isom}(\textbf{P}) \forall A,B: A\neq B \ \Big([g(A) = A \wedge g(B)=B] \implies [g=\sigma_{r_{AB}} \oplus g = id_\textbf{P}]\Big)$$
 
-Note immediately that, by $2.2$ is $g(X) = X \quad \forall X \in r$, then the solution is to find what $g$ does with any $Y \in \textbf{P} - r$. Observe that, let be $l \perp r : Y \in l$, then $g(M) = M \in r \cap l$ and, since orthogonality is also preserved by isometries, $g(l)$ is the orthogonal line to $r$ at $M$, hence $g(l) = l$, then $g(Y) \in l : d(g(Y),M) = d(Y,M)$, in this context it can only be, by the distance of $g(Y)$ to $Y$ and $mid[g(Y),Y]$, $g(Y)=Y$ or $g(Y)=\sigma_r(Y)$.
+Note immediately that, by $2.2$ is $g(X) = X \quad \forall X \in r$, then the solution is to find what $g$ does with any $Y \in \textbf{P} - r$. Observe that, let be $l \perp r : Y \in l$, then $g(M) = M \in r \cap l$ and, since orthogonality is also preserved by \text{Isom}etries, $g(l)$ is the orthogonal line to $r$ at $M$, hence $g(l) = l$, then $g(Y) \in l : d(g(Y),M) = d(Y,M)$, in this context it can only be, by the distance of $g(Y)$ to $Y$ and $mid[g(Y),Y]$, $g(Y)=Y$ or $g(Y)=\sigma_r(Y)$.
 
 Note that $\sigma_r(Y)$ swap half-planes and $id$ do not, it can only be $g(Y)=Y \quad \forall Y \in \textbf{P} -r$ or $g(Y) = \sigma_r(Y) \quad \forall Y \in \textbf{P} - r$. 
 
 <br>
 
-## 3.3. Corolary 3.7: Distinction between isometries of the plane.
+## 3.3. Corolary 3.7: Distinction between \text{Isom}etries of the plane.
 
 As an immediate consecuence of the theorem before:
 
-$$\forall g \in Isom(\textbf{P}) \forall A_1,A_2,A_3: \neg Al(A_1,A_2,A_3) \big(g(A_i) = A_i \quad i=1,2,3 \implies g = id_{\textbf{P}}\big)$$
+$$\forall g \in \text{Isom}(\textbf{P}) \forall A_1,A_2,A_3: \neg Al(A_1,A_2,A_3) \big(g(A_i) = A_i \quad i=1,2,3 \implies g = id_{\textbf{P}}\big)$$
 
-Then, we state a criteria to say whether two isometries are in fact the same:
+Then, we state a criteria to say whether two \text{Isom}etries are in fact the same:
 
-$$\forall g,h \in Isom(\textbf{P}) \forall A_1,A_2,A_3 : \neg Al(A_1,A_2,A_3)\big(g = h \iff  g \circ h^{-1}(A_i)=A_i \quad i=1,2,3\big)\iff$$
+$$\forall g,h \in \text{Isom}(\textbf{P}) \forall A_1,A_2,A_3 : \neg Al(A_1,A_2,A_3)\big(g = h \iff  g \circ h^{-1}(A_i)=A_i \quad i=1,2,3\big)\iff$$
 
-$$\iff \forall g,h \in Isom(\textbf{P}) \forall A_1,A_2,A_3 : \neg Al(A_1,A_2,A_3)\big(g \neq h \iff  \exists i \in \Set{1,2,3} : g \circ h^{-1}(A_i) \neq A_i\big)$$
+$$\iff \forall g,h \in \text{Isom}(\textbf{P}) \forall A_1,A_2,A_3 : \neg Al(A_1,A_2,A_3)\big(g \neq h \iff  \exists i \in \Set{1,2,3} : g \circ h^{-1}(A_i) \neq A_i\big)$$
 
-Then, we would say that two isometries of the plane are the same (or different) when do and undo using one at each do not return to the same point for at least one point.
+Then, we would say that two \text{Isom}etries of the plane are the same (or different) when do and undo using one at each do not return to the same point for at least one point.
 
 <br>
 
@@ -166,9 +166,9 @@ Having clear the notion of reflection and parallalel lines, then let's introduce
 
 ### 3.4.1. Rotation.
 
-Strictly, in plane geometry, we denote as a *rotation* to any isometry which fix only one point in the plane.
+Strictly, in plane geometry, we denote as a *rotation* to any \text{Isom}etry which fix only one point in the plane.
 
-$$\rho \in Isom(\textbf{P}) \text{ is a rotation } \iff \exists ! C \in \textbf{P} : \rho(C)=C$$
+$$\rho \in \text{Isom}(\textbf{P}) \text{ is a rotation } \iff \exists ! C \in \textbf{P} : \rho(C)=C$$
 
 And we call $\rho$ rotation of center $C$; $\rho_C$.
 
@@ -176,7 +176,7 @@ And we call $\rho$ rotation of center $C$; $\rho_C$.
 
 ### 3.4.2. Theorem 3.9. Rotations caracterization.
 
-We are going to see now that any rotation is described in terms of reflections of two secant lines. Specifically, let be $\rho \in Isom(\textbf{P})$ a rotation with center $C$, then:
+We are going to see now that any rotation is described in terms of reflections of two secant lines. Specifically, let be $\rho \in \text{Isom}(\textbf{P})$ a rotation with center $C$, then:
 
 $$\forall (\text{ line } a:C \in a) \ \exists! (\text{ lines }b,b': C \in b,b') : \rho = \sigma_b \sigma_a = \sigma_a \sigma_b $$
 
@@ -192,7 +192,7 @@ Then composing through the left by $\sigma_b$ is $\rho = \sigma_b \circ \sigma_a
 
 <br>
 
-Observe that $\rho^{-1}$ is a rotation as well, since is an isometry and by $\rho$ it can only fix one single point in $\textbf{P}$, hence, applying the same reasoning to $p^{-1}$ we can ensure the existance of $b': C \in b'$ such $\rho^{-1} = \sigma_{b'}\sigma_a \iff \rho = \sigma_a\sigma_{b'}$
+Observe that $\rho^{-1}$ is a rotation as well, since is an \text{Isom}etry and by $\rho$ it can only fix one single point in $\textbf{P}$, hence, applying the same reasoning to $p^{-1}$ we can ensure the existance of $b': C \in b'$ such $\rho^{-1} = \sigma_{b'}\sigma_a \iff \rho = \sigma_a\sigma_{b'}$
 
 <br>
 
@@ -202,17 +202,21 @@ $$\sigma_c  \sigma_a = \rho = \sigma_b \sigma_a \iff \sigma_c = \sigma_b \iff c 
 
 <br>
 
-## 3.5. Translations.
-
-Now, we are going to define what a *translation* is. Geometrically speaking, a translation over the plane is any isometry with no fixed points but leaving as invariant subset only some certain equivalence class of parallel lines.
-
-We remember that parallelism in $\textbf{P}$ is an equivalence relation and if $r$ is a line, then we call $[r]_\sim = \Set{l : l \mid \mid r}$ to the parallel class of $r$, which are the set of all the lines of the plane parallel to $c$.
-
-$$\tau \in Isom(\textbf{P}) \text{ is a traslation } \iff \exists ! [r]_\sim: (\tau(l)=l \quad \forall l \in [r]_\sim)$$
+We may recall that $(\text{Isom}(\textbf{P}), \circ)$ is a group, let's take $\mathcal{R_P} \subset \text{Isom}(\textbf{P})$ the subset of isometries that are rotations of center $P$ along with the identity.
 
 <br>
 
-Note that, let's pick $r$ from $[r]_\sim$ and take some $X \in \textbf{P} - r$, then by the axiom $P7$, there is a unique line $l \in [r]_\sim : X \in l$ and by definition $\tau(X) \in l$ since $l \mid \mid r$ then  is $[X,\tau(X)] \cap r = \varnothing$, so by $P4, \ (ii)$ is $\tau(H_r^i) = H_r^i : i=1,2$. And since $r$ is arbitrary is:
+## 3.5. Translations.
+
+Now, we are going to define what a *translation* is. Geometrically speaking, a translation over the plane is any \text{Isom}etry with no fixed points but leaving as invariant subset only some certain equivalence class of parallel lines.
+
+We remember that parallelism in $\textbf{P}$ is an equivalence relation and if $r$ is a line, then we call $[r]_\sim = \Set{l : l \parallel r}$ to the parallel class of $r$, which are the set of all the lines of the plane parallel to $c$.
+
+$$\tau \in \text{Isom}(\textbf{P}) \text{ is a traslation } \iff \exists ! [r]_\sim: (\tau(l)=l \quad \forall l \in [r]_\sim)$$
+
+<br>
+
+Note that, let's pick $r$ from $[r]_\sim$ and take some $X \in \textbf{P} - r$, then by the axiom $P7$, there is a unique line $l \in [r]_\sim : X \in l$ and by definition $\tau(X) \in l$ since $l \parallel r$ then  is $[X,\tau(X)] \cap r = \varnothing$, so by $P4, \ (ii)$ is $\tau(H_r^i) = H_r^i : i=1,2$. And since $r$ is arbitrary is:
 
 $$\tau(H_r^i) = H_r^i : i=1,2 \quad \forall r \in [r]_\sim$$
 
@@ -220,14 +224,125 @@ $$\tau(H_r^i) = H_r^i : i=1,2 \quad \forall r \in [r]_\sim$$
 
 ### 3.5.1. Exercise 3.1: Caracterization of traslations.
 
-We are now going to see that traslations can also be described in terms of reflections. Let be $\tau$ a traslation of the line $r$ class, then:
+- We are now going to see that traslations can also be described in terms of reflections. Let be $\tau$ a traslation of the line $r$ class, then:
 
-$$\forall (\text{ line } a \perp r) \ \exists! (\text{ lines }b,b':b,b' \perp r,') : \tau = \sigma_b \sigma_a = \sigma_a \sigma_b$$
+    $$\forall (\text{ line } a \perp r) \ \exists! (\text{ lines }b,b':b,b' \perp r) : \tau = \sigma_b \sigma_a = \sigma_a \sigma_{b'}$$
+
+    <br>
+
+    Given some $\tau \in \text{Isom}(\textbf{P}): \tau(l)=l \quad \forall l \in [c]$ and some $a \perp c$. Then, take $A \in \textbf{P} : a \perp_A c$ and consider the line $r  = \tau(a)$, then consider the line $b \perp_M c : M =mid[A, \tau(A)]$. Note that since $\sigma_b(M) = M$ and both $\sigma_b$ and $\tau$ preserves $c$, then $\sigma_b(A)$ and $\tau(A)$ are two points on $c$ at the same distance from $M$ than $A$, distinct from $A$ (since $A \notin b$ and $\tau$ doesnt fix points), so $\sigma_b(A) = \tau(A) \iff \sigma_b \circ \tau (A) = A$
+
+    In fact, for any other point $A' \in a : A' \neq A$, by the axiom $P7$ we can consider the paralel line $c' \in [c] : A' \in c'$. 
+
+    Then:
+
+    - $\tau(A') \in r \cap c'$ (because $\tau(a) = r \wedge \tau(c')=c'$) 
+
+    - Also, since $c' \perp b \implies \sigma_b(c')=c'$ and $\sigma_b(r) = a$ by construction then $\sigma_b(A') \in r \cap c'$.
+
+
+    Hence, since $r$ and $c'$ are orthogonal lines, they only share one point and $\tau(A') = \sigma_b(A') \iff \sigma_b \circ \tau(A') = A'$.
+
+    Thus, $\sigma_b \circ \tau = \sigma_a \oplus \sigma_b \circ \tau = id_\textbf{P}$ but the second is discarded because it would mean $\tau = \sigma_b$ but $\tau$ does not fix any point at all. So $\tau = \sigma_b \sigma_a$ (remember that $\sigma_b ^{-1} = \sigma_b$ because $\sigma_b \circ \sigma_b = id$).
+
+    <br>
+
+    Now, take $\tau^{-1}$, is an \text{Isom}etry and obviously $\tau^{-1}(l) = l \quad \forall l \in [c]$ and it not fix any point.
+
+    Then, let's take $P = \tau^{-1}(A)$, and consider $b' \perp_{mid[P,A]} c$, we can argue as the same way as above taking $\tau^{-1} = \sigma_{b'}\sigma_a \iff \tau = \sigma_a \sigma_{b'}$ and ultimately taking:
+
+    $$\tau = \sigma_b\sigma_a = \sigma_a \sigma_{b'}$$
+
+    <br>
+
+    ![Traslations](/assets/images/Maths/Geometry/Translations.png)
+
+    <br>
+
+    The uniqueness comes from the fact that if $t,t' \subset \textbf{P}$ were two lines in the same conditions than $b,b'$ then we would have:
+
+    $$\tau = \sigma_b \sigma_a = \sigma_t \sigma_a \iff b = t$$
+
+    And by the same argument for $b' = t'$.
+
+    <br>
+
+- For any line $r \subset \textbf{P}$, is $\tau(r) = r \iff r \parallel c$. This departs from our definition but, in any case, is inmediate by the point above:
+
+    $$\tau(r) = \sigma_b \circ \sigma_a (r) = r$$
+
+    Since reflections preserve lines.
+
+    <br>
+
+- **For any pairs of points $A,B : A \neq B$, then $r_{A\tau(A)} \parallel r_{B\tau(B)}$.**
+
+    Is an immediate consecuence from the fact that $\tau$ is a composition of reflections of parallel axis.
+
+    Take some point $A \notin c$ (the case $A \in c$ is trivial), then $\tau(A)$ is a point moved far away by two reflections of axis orthogonals to $c$, then $r_{A\tau(A)}$ is orthogonal to both axis and by the relation between orthogonal and parallel lines, $r$ is parallel to $c$.
+
+    Since $A$ is arbitrary then by the transitivity and simmetric properties of parallel lines $r_{A\tau(A)} \parallel r_{B\tau(B)}$ for any pair of distinct points $A,B$.
+
+    <br>
+
+## 3.6. Example 3.10: Product of two rotations.
+
+Let's consider $\rho_1,\rho_2 \in \text{Isom}(\textbf{P})$, let's consider what is $\rho_1\rho_2$.
 
 <br>
 
-Given some $\tau \in Isom(\textbf{P}): \tau(l)=l \quad \forall l \in [c]$ and some $a \perp c$. Then, take $A \in \textbf{P} : a \perp_A c$ and consider the line $r  = \tau(a)$, then consider the line $b \perp_M c : M =mid[A, \tau(A)]$. Note that since $\sigma_b(M) = M$ and both $\sigma_b$ and $\tau$ preserves $c$, then $\sigma_b(A)$ and $\tau(A)$ are two points on $c$ at the same distance from $M$ than $A$, distinct from $A$ (since $A \notin b$ and $\tau$ doesnt fix points), so $\sigma_b(A) = \tau(A) \iff \sigma_b \circ \tau (A) = A$
+By the characterization of rotations, 
 
-In fact, for any other point $A' \in a : A' \neq A$, by the axiom $P7$ we can consider the paralel line $c' \in [c] : A' \in c'$, since distances are preserved, $d(A,\tau(A)) = d(A', \tau(A')) \implies \tau(A') \in r$ and $b \perp_{M'} c' : M' = mid[A',\tau(A')]$ (remember that $b = m_{A\tau(A)}$ by the uniquity of the orthogonal line to other in a point) and again $\sigma_b \circ \tau(A') =A'$.
+- If $C_1 = C_2 = C$, then for any line $a$ passing through $C$ there are lines exists lines $b_1,b_2$, $t_1,t_2$:
 
-Thus, $\sigma_b \circ \tau = \sigma_a \oplus \sigma_b \circ \tau = id_\textbf{P}$ but the second is discarded because it would mean $\tau = \sigma_b$ but $\tau$ does not fix any point at all. So $\tau = \sigma_b \sigma_a$ (remember that $\sigma_b ^{-1} = \sigma_b$ because $\sigma_b \circ \sigma_b = id$).
+    $$\begin{cases} \rho_1 = \sigma_a \sigma_{b_1} = \sigma_{b_2}\sigma_a \\ \rho_2 = \sigma_a \sigma_{t_1} = \sigma_{t_2}\sigma_a  \ \end{cases}$$
+
+    Note than that we can write: $\rho_1 \rho_2 =\sigma_{b_2}\sigma_{t_1}$, if $b_2\neq t_1$, then $C \in b_2 \cap t_1$ and is the only fixed point by $p_1p_2$ which mean is a rotation of center $C$. (Note that if $b_2 = t_1$, then $p_1p_2 = id_{\textbf{P}} \in \mathcal{R_C}$).
+
+    <br>
+
+- If $C_1 \neq C_2$ considering the line $a = r_{C_1C_2}$, then exists lines $b_1,b_2$, $t_1,t_2$ in the same conditions that before relative to $\rho_1,\rho_2$. Hence, again, $\rho_1 \rho_2 = \sigma_{b_2}\sigma_{t_1}$ is a product of two reflextions, the question is, how many points do $\rho_1\rho_2$ fix.
+
+    If both axis, $b_2,t_1$ share a point, then $\rho_1 \rho_2$ is a rotation by the same reasoning than in the point above. 
+    
+    If not, note that they can't share more than one point by the fact that the lines are different ($C_2 \neq C_1$), then they don't share any and $b_2 \parallel t_1$ and $\rho_1 \rho_2$ is a traslation parallel to $r_{C_2\sigma_{b_2}(C_2)}$.
+
+    <br>
+
+## 3.7. Exercise 3.2. Subgroup of rotations.
+
+We know that in general, the product of isometries is not conmutative. Let's take the second case of the example $3.10$. Consider what happens with $\rho_1 \rho_2(C_1)$ and $\rho_2 \rho_1(C_1)$; since $\rho_1$ fix $C_1$ and $\rho_2 \neq \rho_1$ then $\rho_2(C_1) \neq C_1$ (because it isn't his center) and, consecuently $\rho_1(\rho_2(C_1)) \neq \rho_2(C_1) = \rho_2(\rho_1(C_1))$. 
+
+This means that $\exists g,h \in\text{Isom}(\textbf{P}): gh \neq hg$. 
+
+<br>
+
+### 3.7.1. Abelian subgroup of rotations of the same center.
+
+Let's study that is conmutative in $\mathcal{R_P}$.
+
+<br>
+
+- First, let's demonstrate $(\mathcal{R_P}, \circ)$ is a group.
+
+    Let's take $\rho_1,\rho_2 \in \mathcal{R_P}$, then, observe that $\rho_2^{-1}$ is also a rotation, and we already see above that the product of two rotations is a rotation or the identity so $\rho_1\rho_2^{-1} \in\mathcal{R}_P$.
+
+    <br>
+
+- $\forall \rho \forall \text{ line } a \big[(\rho \in \mathcal{R}_P \wedge P \in a ) \implies \rho^{-1} = \sigma_a \rho \sigma_a \big]$.
+
+    Note that $\rho \in \mathcal{R}_P \implies \forall \text{ line } a :P \in a \ \exists! \text{ lines }b,b' : P \in b,b' \wedge (\rho = \sigma_a \sigma_b = \sigma_{b'} \sigma_a)$ and is $\rho^{-1} = (\sigma_{b'}\sigma_a)^{-1} = \sigma_a\sigma_{b'}$ and $\rho^{-1} = (\sigma_a \sigma_b)^{-1} = \sigma_b \sigma_a$.
+
+    Then, simply observe that:
+
+    $$\begin{cases}\rho^{-1} = \sigma_b \sigma_a \iff \ \sigma_a \rho^{-1} \sigma_a = \sigma_a \sigma_b = \rho \\ \rho^{-1} = \sigma_a \sigma_{b'} \iff \ \sigma_a \rho^{-1} \sigma_a = \sigma_{b'} \sigma_a = \rho \end{cases}$$
+
+    <br>
+
+    Note that what we are saying here is that the inverse of a rotation is as perform the movement through a reflection and then come back.
+
+    ![rotations](/assets/images/Maths/Geometry/rotations.png)
+
+    <br>
+    
+- 
