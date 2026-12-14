@@ -43,9 +43,9 @@ As an example of the use of this terminology, in the post before (point $6.1$ ,T
 
 ## 2.2. Isometries and fixed lines.
 
-Let's see a special case in which fixed points and fixed sets relate between them. We did say before that this two notions are not related in a direct way adn we use the reflection to ilustrate it an \text{Isom}etry that fix a set do not necesarily fix each point of the set.
+Let's see a special case in which fixed points and fixed sets relate between them. We did say before that this two notions are not related in a direct way adn we use the reflection to ilustrate it an Isometry that fix a set do not necesarily fix each point of the set.
 
-We are gonna see now that **any \text{Isom}etry that fix two points of a line necesarily fix the line it self as a set and any other point of the line by the way**, we will say that it strictly fix the line. Quicly, let be $g \in \text{Isom}(\textbf{P})$, a line $r$ and $A,B \in r : A \neq B \wedge g(A) = A \wedge g(B) = B$, then $\forall X(X \in r \implies g(X) = X)$. 
+We are gonna see now that **any isometry that fix two points of a line necesarily fix the line it self as a set and any other point of the line by the way**, we will say that it strictly fix the line. Quicly, let be $g \in \text{Isom}(\textbf{P})$, a line $r$ and $A,B \in r : A \neq B \wedge g(A) = A \wedge g(B) = B$, then $\forall X(X \in r \implies g(X) = X)$. 
 
 <br>
 
@@ -126,13 +126,13 @@ We are now going to recall the fundamental properties of the axial reflection. L
 
     $$\forall X(r_{X\sigma_r(X)}\perp r \wedge mid[X,\sigma_r(X)] \in r)$$
 
-An \text{Isom}etry with this all four properties is called reflection of axis $r$ and is uniquely determined by $r$.
+An Isometry with this all four properties is called reflection of axis $r$ and is uniquely determined by $r$.
 
 <br>
 
-## 3.2. Theorem 3.6. Characterization of the \text{Isom}etry fixing two points.
+## 3.2. Theorem 3.6. Characterization of the Isometry fixing two points.
 
-We are going to see that an \text{Isom}etry that fix two points is an axis reflection or the identity. Formally:
+We are going to see that an Isometry that fix two points is an axis reflection or the identity. Formally:
 
 $$\forall g \in \text{Isom}(\textbf{P}) \forall A,B: A\neq B \ \Big([g(A) = A \wedge g(B)=B] \implies [g=\sigma_{r_{AB}} \oplus g = id_\textbf{P}]\Big)$$
 
@@ -166,7 +166,7 @@ Having clear the notion of reflection and parallalel lines, then let's introduce
 
 ### 3.4.1. Rotation.
 
-Strictly, in plane geometry, we denote as a *rotation* to any \text{Isom}etry which fix only one point in the plane.
+Strictly, in plane geometry, we denote as a *rotation* to any Isometry which fix only one point in the plane.
 
 $$\rho \in \text{Isom}(\textbf{P}) \text{ is a rotation } \iff \exists ! C \in \textbf{P} : \rho(C)=C$$
 
@@ -192,7 +192,7 @@ Then composing through the left by $\sigma_b$ is $\rho = \sigma_b \circ \sigma_a
 
 <br>
 
-Observe that $\rho^{-1}$ is a rotation as well, since is an \text{Isom}etry and by $\rho$ it can only fix one single point in $\textbf{P}$, hence, applying the same reasoning to $p^{-1}$ we can ensure the existance of $b': C \in b'$ such $\rho^{-1} = \sigma_{b'}\sigma_a \iff \rho = \sigma_a\sigma_{b'}$
+Observe that $\rho^{-1}$ is a rotation as well, since is an Isometry and by $\rho$ it can only fix one single point in $\textbf{P}$, hence, applying the same reasoning to $p^{-1}$ we can ensure the existance of $b': C \in b'$ such $\rho^{-1} = \sigma_{b'}\sigma_a \iff \rho = \sigma_a\sigma_{b'}$
 
 <br>
 
@@ -208,7 +208,7 @@ We may recall that $(\text{Isom}(\textbf{P}), \circ)$ is a group, let's take $\m
 
 ## 3.5. Translations.
 
-Now, we are going to define what a *translation* is. Geometrically speaking, a translation over the plane is any \text{Isom}etry with no fixed points but leaving as invariant subset only some certain equivalence class of parallel lines.
+Now, we are going to define what a *translation* is. Geometrically speaking, a translation over the plane is any Isometry with no fixed points but leaving as invariant subset only some certain equivalence class of parallel lines.
 
 We remember that parallelism in $\textbf{P}$ is an equivalence relation and if $r$ is a line, then we call $[r]_\sim = \Set{l : l \parallel r}$ to the parallel class of $r$, which are the set of all the lines of the plane parallel to $c$.
 
@@ -247,7 +247,7 @@ $$\tau(H_r^i) = H_r^i : i=1,2 \quad \forall r \in [r]_\sim$$
 
     <br>
 
-    Now, take $\tau^{-1}$, is an \text{Isom}etry and obviously $\tau^{-1}(l) = l \quad \forall l \in [c]$ and it not fix any point.
+    Now, take $\tau^{-1}$, is an Isometry and obviously $\tau^{-1}(l) = l \quad \forall l \in [c]$ and it not fix any point.
 
     Then, let's take $P = \tau^{-1}(A)$, and consider $b' \perp_{mid[P,A]} c$, we can argue as the same way as above taking $\tau^{-1} = \sigma_{b'}\sigma_a \iff \tau = \sigma_a \sigma_{b'}$ and ultimately taking:
 
@@ -317,8 +317,6 @@ This means that $\exists g,h \in\text{Isom}(\textbf{P}): gh \neq hg$.
 
 <br>
 
-### 3.7.1. Abelian subgroup of rotations of the same center.
-
 Let's study that is conmutative in $\mathcal{R_P}$.
 
 <br>
@@ -345,4 +343,71 @@ Let's study that is conmutative in $\mathcal{R_P}$.
 
     <br>
     
-- 
+- $\forall g,h(g,h \in \mathcal{R}_P \implies gh = hg)$. Which is as much as say that that $(\mathcal{R_P}, \circ)$ is an abelian group.
+
+    The proof is simple. Take some $g,h \in \mathcal{R_P}$, then take also some line $a \subset \textbf{P} : P \in a$ and observe that exists $b,b' : g = \sigma_b \sigma_a = \sigma_a \sigma_{b'}$ and $t,t' : h = \sigma_t \sigma_a = \sigma_a \sigma_{t'}$. Then, $gh = \sigma_b \sigma_{t'}$ and by the point above:
+    
+    $$hg = \sigma_a\sigma_{t'} \sigma_{b}\sigma_a = (\sigma_{t'}\sigma_b)^{-1} = ((gh)^{-1})^{-1}  =gh$$
+    
+    <br>
+
+- $\forall g,h\big[(g,h \in \mathcal{R}_P \wedge \exists X \in \textbf{P} - P : g(X) = h(X)) \implies g = h\big]$. This is, if two rotations coincides in at least other point than the center, then are the same rotation.
+
+    Observe that:
+
+    $$\begin{cases} h(X) = g(X) \\ h(P) = g(P) \end{cases} \iff \begin{cases} h^{-1} \circ g(X) = X \\ h^{-1} \circ g (P) =P \end{cases}$$
+
+    And according to $3.2.$ $h^{-1}g = id_{\textbf{P}} \oplus h^{-1}g=\sigma_{r_{XP}}$, but the second case is imposible since $\mathcal{R}_P$ is a group so $h^{-1} \circ g \in \mathcal{R}_P$ and a reflection do fix more than one single point so it can only be $h^{-1} \circ g = id_\textbf{P} \iff g = h$.
+
+    <br>
+
+
+## 3.8. Exercise 3.3. Properties of conjugate isometries.
+
+Let $P \in \textbf{P}$ and $h \in \text{Isom}(\textbf{P})$, then, demonstrate that:
+
+- $g \in \mathcal{R}_P - \Set{id_{\textbf{P}}} \implies hgh^{-1} \in \mathcal{R}_{h(P)}$.
+
+    What have to be demonstrated is that $hgh^{-1}$ only fix $h(P)$. This is pretty clear:
+
+    $$hgh^{-1}(h(P)) = h(g(h^{-1}(h(P)))) = h(P)$$
+
+    Now, let's suppose that $Y \in \textbf{P} : hgh^{-1}(Y)=Y$, then:
+
+    $$Y = hgh^{-1}(Y) \iff h^{-1}(Y) = g(h^{-1}(Y)) \underbrace{\iff}_{g \ \in \ \mathcal{R}_P - \Set{id_{\textbf{P}}}} h^{-1}(Y) = P \iff Y =h(P)$$
+
+    Hence, the condition of be fixed by $hgh^{-1}$ automatically force to be $h(P)$.
+
+    <br>
+
+- Let $r \subset \textbf{P}$, a line, then $h\sigma_r h^{-1} = \sigma_{h(r)}$.
+
+    First things first, $h(r)$ is a line since $h$ preserves it, so the expression $\sigma_{h(r)}$ makes sense.
+
+    What characterizes $\sigma_{h(r)}$ is the following two points:
+
+    - $\sigma_{h(r)} \circ \sigma_{h(r)} = id_{\textbf{P}}$
+    - $\forall X(X \in h(r) \iff \sigma_{h(r)}(X)=X)$
+
+    Then, immediately $h\sigma_rh^{-1} h \sigma_r h^{-1} = id_{\textbf{P}}$.     
+    
+    Now, osberve also that:
+
+    $$\forall X \big(h\sigma_r h^{-1}(X) =X \iff \sigma_{r}(h^{-1}(X)) = h^{-1}(X) \iff h^{-1}(X) \in r \iff X \in h(r)\big)$$
+
+    <br>
+
+## 3.9. Exercise 3.4. Another caracterization of orthogonal lines.
+
+Let be $a,b$ two lines, then, :
+
+- $\sigma_a \sigma_b \sigma_a = \sigma_{\sigma_a(b)}$ Immediate from the second point of $3.8$.
+
+- $\sigma_a  \sigma_b = \sigma_b \sigma_a \iff a \perp b \oplus a = b$.
+
+    Suppose $\sigma_a \sigma_b = \sigma_b \sigma_a$, then: 
+    
+    $$\sigma_a \sigma_b \sigma_a = \sigma_{\sigma_a(b)} = \sigma_b \iff \sigma_a(b) = b \iff (a \perp b \oplus a = b)$$
+    
+    By the point above and the caracterization of orthogonal lines (observe that since we don't assume $a \neq b$ we can't assume that $a\perp b$ is the only possibility). 
+    
