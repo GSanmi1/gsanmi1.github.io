@@ -39,7 +39,7 @@ Modular aritmetic is the aritmetic operation involving integers refering only of
 
 ## 2.1. Euclidean Division.
 
-We have the following theorem in $\mathbb{Z}$. Let $q \geq 1$ a fixed integer, then:
+We have the following theorem in $\mathbb{Z}$. Let $q \geq 1$ be a fixed integer, then:
 
 $$\forall p \in \mathbb{Z} \ \exists! n,r \in \mathbb{Z} : (p = nq + r \wedge 0 \leq r < q)$$
 
@@ -110,7 +110,7 @@ Note then that the modulo let us to decompse an infinite set as $\mathbb{Z}$ in 
 
 <br>
 
-# 4. Great Common Divisor theorem.
+# 4. Great Common Divisor Theorem.
 
 The GCD (Great Common Divisor) theorem is one of the most important theorems in Number Theory. Before, we define the remainder as the quantity that remains from an integer when we substract from him the maximum amount of copies available of other integer. Then, GCD expands this to two integers and transform it into a question; what remains of some integer if you can discard both copies of other two? The theorem states that the result is, once again, a remainder: the remainder modulo a single integer called great common divisor of those two.
 

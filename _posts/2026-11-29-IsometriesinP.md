@@ -208,7 +208,7 @@ We may recall that $(\text{Isom}(\textbf{P}), \circ)$ is a group, let's take $\m
 
 ## 3.5. Translations.
 
-Now, we are going to define what a *translation* is. Geometrically speaking, a translation over the plane is any Isometry with no fixed points but leaving as invariant subset only some certain equivalence class of parallel lines.
+Now, we are going to define what a *translation* is. Geometrically speaking, a translation over the plane is any Isometry with no fixed points leaving as invariant subset only some certain equivalence class of parallel lines along with his halfplanes..
 
 We remember that parallelism in $\textbf{P}$ is an equivalence relation and if $r$ is a line, then we call $[r]_\sim = \Set{l : l \parallel r}$ to the parallel class of $r$, which are the set of all the lines of the plane parallel to $c$.
 
@@ -411,3 +411,95 @@ Let be $a,b$ two lines, then, :
     
     By the point above and the caracterization of orthogonal lines (observe that since we don't assume $a \neq b$ we can't assume that $a\perp b$ is the only possibility). 
     
+    <br>
+
+<br>
+
+## 3.10. Central Symmetry.
+
+### 3.10.1. Definition.
+
+We are going to discuss now a special rotation, the one formed through the reflections of two orthogonal axis. Is called *Central Reflection*: $\sigma_P = \sigma_a \sigma_b$
+
+![Central reflection](/assets/images/Maths/Geometry/CReflection.png)
+
+
+
+Central reflection has the following properties:
+
+- $\sigma_P \circ \sigma_P = id_\textbf{P}$
+
+    Let's note that $a \perp b \implies \sigma_a \sigma_b = \sigma_b \sigma_a$, then:
+
+    $$\sigma_P \circ \sigma_P = \sigma_a \sigma_b \sigma_a \sigma_b = \sigma_a \sigma_b \sigma_b \sigma_a = id_\textbf{P}$$
+
+    <br>
+
+- $mid[X,\sigma_P(X)] = P$
+
+    Take some $X$, then $\sigma_P (mid[X,\sigma_P(X)])= mid[X,\sigma_P(X)]$ so $mid[X,\sigma_P(X)] = P$ since is the only fixed point by $\sigma_P$. 
+
+    <br>
+
+- $\sigma_P = \sigma_{a'}\sigma_{b'} \quad \forall a',b' : a' \perp_P b'$.
+
+    Is immediate from the point above.
+
+    <br>
+
+### 3.10.2. Caracterization of the lines through the Central Symmetry.
+
+Let $P \in \textbf{P}$ and $\sigma_P$ and $r \subset \textbf{P}$ a point, central symmetry and a line of the plane, then: $r \parallel \sigma_P(r)$.
+
+<br>
+
+Observe that, if $P \in r$ then $\sigma_P(r)=r$. Take some $X \in r : X \neq P$, then $P = mid[X,\sigma_P(X)] \in r$ so $[X,\sigma_P(X)]$ is in the line passing through $X$ and $P$, then $\sigma_P(r) = r_{XP}=r$.
+
+Let's suppose that $P \notin r$, then is $r \cap \sigma_P(r) = \varnothing$, otherwise:
+
+$$\exists X \in r: \sigma_P(X) \in r \implies [X,\sigma_P(X)] \subset r$$
+
+with $P = mid [X,\sigma_P(X)] \in r$ in contradiction with the premise that $P \notin r$.
+
+<br>
+
+### 3.10.3. Exercise 3.5. Traslations in terms of central symmetries.
+
+- Let $\tau \in Isom(\textbf{P})$ and $A \in \textbf{P}$, then exists unique $B,B' \in \textbf{P}$ such $\tau = \sigma_A \sigma_B = \sigma_{B'}\sigma_A$. 
+
+    <br>
+
+    Observe that if $\tau$ is a traslation parallel to $c$, then, let be $A \in \textbf{P}$ take $c' \parallel c : A \in c'$. Now, for any $a \perp c' \implies \exists b,b'\perp c : \tau  =\sigma_a \sigma_b = \sigma_{b'}\sigma_a$, take then some $a \perp_A c'$ and $b \perp c' : \tau = \sigma_a \sigma_b$ then let's call $B = b \cap c'$ and observe that:
+
+    $$\begin{cases} a \perp_A c' \implies \sigma_A = \sigma_a\sigma_{c'} \\ c' \perp_B b \implies \sigma_B = \sigma_{c'}\sigma_b\end{cases}$$
+
+    Thus, $\tau = \sigma_a\sigma_b = \sigma_a \sigma_{c'}\sigma_{c'}\sigma_b = \sigma_A \sigma_B$. A similar argument demonstrates that $\tau = \sigma_{B'}\sigma_A$, keep in mind that orthogonality is a simmetric relation $a \perp b \iff b \perp a$.
+
+    The uniqness comes directly from the uniqueness of the lines.
+
+    <br>
+
+- Note also that if $\tau$ is a composition of central symmetries, then for any line $r$, $r \parallel \tau(r)$. Is a direct consecuence from the fact that central simmetries send lines to parallel lines and the transitive property of the parallel property:
+
+    $$r \parallel \sigma_B(r) \parallel \sigma_A(\sigma_B (r)) = \tau(r)$$
+
+    <br>
+
+## 3.11. Glide reflection.
+
+We are going to present an isometry such doesn't fix any point but is not a traslation. Is what you get when you compose a reflection with a traslation. Let be $\tau$ a traslation parallel to $c$, then:
+
+$$\varphi = \sigma_c \tau$$
+
+Is an isometry with the following caracteristics:
+
+- Leaves $c$ as an invariant subset.
+- Doesn't fix any point.
+- Exchange the halfplanes of edge $c$. (This is what distinct from common translations).
+
+    <br>
+
+![glide_reflection](/assets/images/Maths/Geometry/glide_reflection.png)
+
+<br>
+

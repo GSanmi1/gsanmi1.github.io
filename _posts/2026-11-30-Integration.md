@@ -96,5 +96,21 @@ In the other hand, some integration properties can be read through the different
 
 <br>
 
-# 4. The definte integral: approximating areas.
+# 4. The definite integral: approximating areas.
+
+## 4.1. Riemann sum. Area under the curve.
+
+Let $f(x)$ be defined on a closed interval $[a, b]$ and let $P$ be a regular partition of $[a, b]$. Let $\Delta x$ be the width of each subinterval $[x_{i-1}, x_i]$ and for each $i$, let $x_i^*$ be any point in $[x_{i-1}, x_i]$. A **Riemann sum** is defined for $f(x)$ as
+
+$$\sum_{i=1}^{n} f(x_i^*)\Delta x$$
+
+
+Then, we call to the area under the curve of $f$ in $[a,b]$ to
+
+$$\lim_{n \to \infty}\sum_{i=1}^{n} f(x_i^*)\Delta x$$
+
+<br>
+
+## 4.2. Definite integral.
+
 
