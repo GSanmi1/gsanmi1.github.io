@@ -142,7 +142,7 @@ Note that $\sigma_r(Y)$ swap half-planes and $id$ do not, it can only be $g(Y)=Y
 
 <br>
 
-## 3.3. Corolary 3.7: Distinction between Isometries of the plane.
+## 3.3. Corolary 3.7: Caracterization of the identity isometry.
 
 As an immediate consecuence of the theorem before:
 
@@ -503,3 +503,69 @@ Is an isometry with the following caracteristics:
 
 <br>
 
+# 4. Clasification of the isommetries of the plane.
+
+We are going to see that we've touched all type of isometries in the plane. Meaning that all of them are compositions of reflections and they can be expressed as the composition of four or less reflections.
+
+<br>
+
+## 4.1. Theorem 3.15. Clasification of the isommetries.
+
+Let be $g \in Isom(\textbf{P})$, then $g$ is either a reflection, a rotation, a traslation, a glide reflection or the identity.
+
+<br>
+
+Observe quickly that we can go through the fixed points of $g$:
+
+- By $3.3$ (Corolary $3.7$), if $g$ fix three points non-aligned points (or more), then $g = id_\textbf{P}$.
+- By $3.2$ (Theorem $3.6$), if $g$ fix two points is either the identity or a reflection.
+- By $3.4$, if $g$ only fix one point then is a rotation.
+- By $3.5$, if $g$ does not fix any point, then is either a translation or a glide reflection whether if let invariant the halfplanes of the line that left invariant or exchanges it.
+
+| Type | Notation | Fixed points | Invariant lines | Half-planes of the invariant lines | Product of reflections | $g \circ g$ |
+|:---|:---|:---|:---|:---|:---|:---|
+| Identity | $id_\textbf{P}$ | $\textbf{P}$ | every line | all preserved | $\sigma_r\sigma_r \quad \forall \text{ line } r \subset \textbf{P}$ | $id_\textbf{P}$ |
+| Reflection of axis $r$ | $\sigma_r$ | $r$ | $\Set{r} \cup \Set{l : l \perp r}$ | $\sigma_r(H_r^1) = H_r^2$; $\sigma_r(H_l^i) = H_l^i$ if $l \perp r$ | $\sigma_r$ | $id_\textbf{P}$ |
+| Rotation of center $C$ | $\rho_C$ | $\Set{C}$ | none | — | $\sigma_b\sigma_a$, with $a \cap b = \Set{C}$ and $a \not\perp b$ | a rotation of center $C$ |
+| Central symmetry of center $C$ | $\sigma_C$ | $\Set{C}$ | $\Set{l: C \in l}$ | $\sigma_C(H_l^1) = H_l^2$ if $C \in l$ | $\sigma_b\sigma_a$, with $a \perp_C b$ | $id_\textbf{P}$ |
+| Translation parallel to $c$ | $\tau$ | $\varnothing$ | $\Set{l : l \parallel c}$ | $\tau(H_l^i) = H_l^i$ if $l \parallel c$ | $\sigma_b\sigma_a$, with $a, b \perp c$ and $a \neq b$; also $\sigma_A\sigma_B$, with $A \neq B$ and $r_{AB} \parallel c$ | a translation parallel to $c$ |
+| Glide reflection of axis $c$ | $\varphi = \sigma_c\tau$, with $\tau$ parallel to $c$ | $\varnothing$ | only $c$ | $\varphi(H_c^1) = H_c^2$ | $\sigma_c\sigma_b\sigma_a$, with $a, b \perp c$ and $a \neq b$ | $\tau\tau$, a translation parallel to $c$, since $\sigma_c\tau = \tau\sigma_c$ |
+
+The rotation row assumes $\rho_C \neq \sigma_C$. The central symmetry is also a rotation of center $C$; it has its own row because its invariant lines and its square differ.
+
+<br>
+
+## 4.2. Exercise 3.6.
+
+### 4.2.1. Let be $T(\textbf{P})$ the subset of traslations of $\textbf{P}$ along with the identity, then $(T(\textbf{P}),\circ)$ is a subgroup of $(\text{Isom}(\textbf{P}),\circ)$.
+
+
+Let be $h,g \in T(\textbf{P})$, then is enough to prove that $gh^{-1} \in T(\textbf{P})$. We will do it in two steps:
+
+- First, observe that if $h \in T(\textbf{P})$, then is a composition of reflections of parallel axis $a,b$ (or $b'$) such do not fix any point and left invariant the halfplaces of anny orthogonal line to the axis $a,b,b'$. Then, $h^{-1}$ is the inverse composition of the same reflections and, in consecuence, it left invariants the same subsets and don't fix any point, hence $h^{-1} \in T(\textbf{P})$.
+
+    <br>
+
+- Consider then now $g,h \in T(\textbf{P})$, if both left invariant the same line, then obviously $gh \in T(\textbf{P})$. 
+
+    Suppose then that each translation left invariant different class of parallel lines, meaning that if $a,b$ are lines such $g(a) = a$ and $h(b) = b$, then $a \cap b \neq \varnothing$. 
+    
+    Let be $P \in a \cap b$, then exists $A,A',B,B' \in \textbf{P}$ such $g=\sigma_A \sigma_P = \sigma_P \sigma_{A'}, h=\sigma_B \sigma_P = \sigma_P \sigma_{B'}$, then $gh = \sigma_A \sigma_{B'}$ and, by the properties of the central symmertries, let's see that is the translation that left invariant the class of lines parallel to $r_{AB'}$:
+
+    Note first that $A \neq B'$ necesarily, so $gh$ doesn't fix any point since $\sigma_A, \sigma_{B'}$ do not fix any other point than $A$ and $B'$ respectively. Take $r_{AB'}$ as $r$, then, consider $l \perp_A r$ and $t \perp_{B'}r$, then is:
+
+    $$gh = \sigma_A \sigma_{B'} = \sigma_l \sigma_r \sigma_r \sigma_t = \sigma_l \sigma_t : l,t \perp r$$
+
+    So $gh(r) = r$ and the halfplanes of edge $r$ are invariant sets as we see in the translation sections, so $gh \in T(\textbf{P})$
+
+    <br>
+
+### 4.2.2. The set of the rotations, translations and the identity of the plane is a group.
+
+Since we did see that the composition of two rotations is a rotation or a traslation or the identity and two translations is a translation or the identity, we have only to demonstrate that the composition between a rotation and a translation is either a rotation or a translation.
+
+Take some rotation $\rho \in \mathcal{R}_C$ and some translation $\tau \in T$. Consider $c$ some line left invariant by $\tau$ then we can consider $c' \parallel_C c$ and $a \perp_C c'$. In this context there are lines $t,t' \perp c' : \tau = \sigma_a \sigma_{t'} = \sigma_t \sigma_a$ and $b,b': C \in b,b'$ such $\rho = \sigma_a \sigma_{b'} = \sigma_b \sigma_a$, hence we have:
+
+$$\begin{cases} \rho \tau = \sigma_b \sigma_{t'} \\ \tau \rho = \sigma_{t}\sigma_{b'}\end{cases}$$
+
+Let's note that since $b,b',a$ pass through $C$ and are different lines, they can't be parallel, hence $b,b',t,t'$ are not parallel either (since $t,t'$ are orthogonal to $c'$ just as $a$), then $b\cap t',t \cap b' \neq \varnothing$ and $\rho \tau, \tau \rho$ are rotations of center $b\cap t'$ and $t \cap b'$ respectively since they are a composition of reflextions of non-parallel axis.

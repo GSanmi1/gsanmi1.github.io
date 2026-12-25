@@ -45,14 +45,13 @@ $$\forall p \in \mathbb{Z} \ \exists! n,r \in \mathbb{Z} : (p = nq + r \wedge 0 
 
 This theorem, called Euclidean Division, postulates that any integer can be decomposed in terms of any other integer disregarding a margin we call *remainder*. Essentially, the formal statement above should be read as; fixed some integer, then, any other integer exists inside it a unique amount of times neglecting a marging inferior than that very amount.
 
-
 <br>
 
 ## 2.2. Reminder: Definition.
 
 If is $p = nq + r : 0 \leq r < n$, then $r$ can be legitimatly understanded as what is left from $p$ seen through the optic of $q$ but is convenient to understand it, instead, as what remains of $p$ when all the copies of $q$ are disregarded. The remainder is what $p$ has in common with all those integers builded from $p$ by adding or substracting copies of $q$:
 
-$$ p + mq = (nq + r) + mq = (n+m)q + r \quad \forall m \in \mathbb{Z}$$
+$$p + mq = (nq + r) + mq = (n+m)q + r \quad \forall m \in \mathbb{Z}$$
 
 And the remainder does not change.
 

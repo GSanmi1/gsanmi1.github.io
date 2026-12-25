@@ -113,4 +113,36 @@ $$\lim_{n \to \infty}\sum_{i=1}^{n} f(x_i^*)\Delta x$$
 
 ## 4.2. Definite integral.
 
+### 4.2.1. Definition.
 
+If $f(x)$ is a function defined on an interval $[a, b]$, the **definite integral** of $f$ from $a$ to $b$ is given by
+
+$$\int_a^b f(x)\,dx = \lim_{n \to \infty} \sum_{i=1}^{n} f(x_i^*)\,\Delta x, \tag{5.8}c$$
+
+provided the limit exists. 
+
+If this limit exists, the function $f(x)$ is said to be integrable on $[a, b]$, or is an **integrable function**.
+
+Observe then that the properties of the definite integral comes from the merged properties of the limits and the summatories.
+
+<br>
+
+### 4.2.2. Integration and Continuity.
+
+If $f$ is continuous in $[a,b]$, then $f$ is integrable on $[a,b]$.
+
+Functions that are not continuous on may still be integrable, depending on the nature of the discontinuities. For example, functions continuous on a closed interval, apart from a finite number of jump discontinuities, are integrable. 
+
+<br> 
+
+### 4.2.3. Definite Integral and Net-Signed and Total Area.
+
+Let $f(x)$ be an integrable function defined on an interval $[a, b]$. Let $A_1$ represent the area between $f(x)$ and the $x$-axis that lies *above* the axis and let $A_2$ represent the area between $f(x)$ and the $x$-axis that lies *below* the axis. Then, the **net signed area** between $f(x)$ and the $x$-axis is given by
+
+$$\int_a^b f(x)\,dx = A_1 - A_2$$
+
+The **total area** between $f(x)$ and the $x$-axis is given by
+
+$$\int_a^b |f(x)|\,dx = A_1 + A_2$$
+
+<br>
